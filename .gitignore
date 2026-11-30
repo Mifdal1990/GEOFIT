@@ -1,0 +1,38 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilation
+**/bin/
+**/obj/
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.cache
+
+# Paramètres locaux et secrets
+appsettings.json
+**/appsettings.json
+.env
+**/.env
+secrets.json
+**/secrets.json
+
+# Certificats et clés privées
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Sauvegardes et bases de données locales
+*.bak
+*.dump
+*.sqlite
+*.db
+# Profils de publication locaux
+**/PublishProfiles/*.pubxml
